@@ -1,0 +1,16 @@
+# Snapshots en logs horen BUITEN deze repo te staan.
+# Deze regels zijn een vangnet voor als ze er per ongeluk toch in belanden.
+snapshots/
+logs/
+*.log
+
+# Lokale configuratie met echte servernamen of paden
+config.local.psd1
+
+# Pester-testresultaten
+testResults.xml
+coverage.xml
+
+# macOS- en editorbestanden
+.DS_Store
+.vscode/
