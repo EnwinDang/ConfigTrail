@@ -16,7 +16,7 @@
 
     # DNS-server en de zones die we vastleggen.
     DnsServer               = 'localhost'
-    DnsZones                = @('ehb.local')
+    DnsZones                = @('configtrail.local')
 
     # Wijzigingen aan deze groepen worden gemarkeerd in het rapport.
     SensitiveGroups         = @('Domain Admins', 'Enterprise Admins', 'Schema Admins', 'Administrators', 'DnsAdmins')
