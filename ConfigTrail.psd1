@@ -16,7 +16,7 @@
 
     # Alleen deze functies zijn zichtbaar voor de gebruiker.
     # Elke nieuwe functie uit Public/ voegen we hier toe.
-    FunctionsToExport = @()
+    FunctionsToExport = @('New-ConfigTrailSnapshot')
     CmdletsToExport   = @()
     VariablesToExport = @()
     AliasesToExport   = @()
